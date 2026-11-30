@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ SUNDAY · NOVEMBER 29, 2026 ✧</sub></p>
+<p><sub>✧ MONDAY · NOVEMBER 30, 2026 ✧</sub></p>
 
-<p><i>“A voice of one calling: “Prepare the way for the Lord in the wilderness; make a straight highway for our God in the desert.”</i></p>
+<p><i>“The Lord loves righteousness and justice; the earth is full of His loving devotion.”</i></p>
 
-<p><b>— Isaiah 40:3 (BSB)</b></p>
+<p><b>— Psalm 33:5 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/ISA.40.3">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/PSA.33.5">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
