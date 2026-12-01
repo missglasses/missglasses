@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ MONDAY · NOVEMBER 30, 2026 ✧</sub></p>
+<p><sub>✧ TUESDAY · DECEMBER 01, 2026 ✧</sub></p>
 
-<p><i>“The Lord loves righteousness and justice; the earth is full of His loving devotion.”</i></p>
+<p><i>“In everything, I showed you that by this kind of hard work we must help the weak, remembering the words of the Lord Jesus Himself: ‘It is more blessed to give than to receive.’””</i></p>
 
-<p><b>— Psalm 33:5 (BSB)</b></p>
+<p><b>— Acts 20:35 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/PSA.33.5">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/ACT.20.35">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
