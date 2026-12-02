@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ TUESDAY · DECEMBER 01, 2026 ✧</sub></p>
+<p><sub>✧ THURSDAY · DECEMBER 03, 2026 ✧</sub></p>
 
-<p><i>“In everything, I showed you that by this kind of hard work we must help the weak, remembering the words of the Lord Jesus Himself: ‘It is more blessed to give than to receive.’””</i></p>
+<p><i>“Therefore keep watch, because you do not know the day on which your Lord will come.”</i></p>
 
-<p><b>— Acts 20:35 (BSB)</b></p>
+<p><b>— Matthew 24:42 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/ACT.20.35">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/MAT.24.42">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
