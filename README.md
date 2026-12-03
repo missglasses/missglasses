@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ THURSDAY · DECEMBER 03, 2026 ✧</sub></p>
+<p><sub>✧ FRIDAY · DECEMBER 04, 2026 ✧</sub></p>
 
-<p><i>“Therefore keep watch, because you do not know the day on which your Lord will come.”</i></p>
+<p><i>“For to me, to live is Christ, and to die is gain.”</i></p>
 
-<p><b>— Matthew 24:42 (BSB)</b></p>
+<p><b>— Philippians 1:21 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/MAT.24.42">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/PHP.1.21">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
