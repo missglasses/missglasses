@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ FRIDAY · DECEMBER 04, 2026 ✧</sub></p>
+<p><sub>✧ SATURDAY · DECEMBER 05, 2026 ✧</sub></p>
 
-<p><i>“For to me, to live is Christ, and to die is gain.”</i></p>
+<p><i>“Beloved, do not imitate what is evil, but what is good. The one who does good is of God; the one who does evil has not seen God.”</i></p>
 
-<p><b>— Philippians 1:21 (BSB)</b></p>
+<p><b>— 3 John 1:11 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/PHP.1.21">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/3JN.1.11">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
