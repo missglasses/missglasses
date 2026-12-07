@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ SUNDAY · DECEMBER 06, 2026 ✧</sub></p>
+<p><sub>✧ MONDAY · DECEMBER 07, 2026 ✧</sub></p>
 
-<p><i>“For unto us a child is born, unto us a son is given, and the government will be upon His shoulders. And He will be called Wonderful Counselor, Mighty God, Everlasting Father, Prince of Peace.”</i></p>
+<p><i>“I have been crucified with Christ, and I no longer live, but Christ lives in me. The life I live in the body, I live by faith in the Son of God, who loved me and gave Himself up for me.”</i></p>
 
-<p><b>— Isaiah 9:6 (BSB)</b></p>
+<p><b>— Galatians 2:20 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/ISA.9.6">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/GAL.2.20">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
