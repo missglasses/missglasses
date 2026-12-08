@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ MONDAY · DECEMBER 07, 2026 ✧</sub></p>
+<p><sub>✧ TUESDAY · DECEMBER 08, 2026 ✧</sub></p>
 
-<p><i>“I have been crucified with Christ, and I no longer live, but Christ lives in me. The life I live in the body, I live by faith in the Son of God, who loved me and gave Himself up for me.”</i></p>
+<p><i>“Be strong and courageous, all you who hope in the Lord.”</i></p>
 
-<p><b>— Galatians 2:20 (BSB)</b></p>
+<p><b>— Psalm 31:24 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/GAL.2.20">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/PSA.31.24">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
