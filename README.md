@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ TUESDAY · DECEMBER 08, 2026 ✧</sub></p>
+<p><sub>✧ WEDNESDAY · DECEMBER 09, 2026 ✧</sub></p>
 
-<p><i>“Be strong and courageous, all you who hope in the Lord.”</i></p>
+<p><i>“God presented Him as an atoning sacrifice in His blood through faith, in order to demonstrate His righteousness, because in His forbearance He had passed over the sins committed beforehand.”</i></p>
 
-<p><b>— Psalm 31:24 (BSB)</b></p>
+<p><b>— Romans 3:25 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/PSA.31.24">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/ROM.3.25">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
