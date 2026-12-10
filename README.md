@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ WEDNESDAY · DECEMBER 09, 2026 ✧</sub></p>
+<p><sub>✧ THURSDAY · DECEMBER 10, 2026 ✧</sub></p>
 
-<p><i>“God presented Him as an atoning sacrifice in His blood through faith, in order to demonstrate His righteousness, because in His forbearance He had passed over the sins committed beforehand.”</i></p>
+<p><i>“Every good and perfect gift is from above, coming down from the Father of the heavenly lights, with whom there is no change or shifting shadow.”</i></p>
 
-<p><b>— Romans 3:25 (BSB)</b></p>
+<p><b>— James 1:17 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/ROM.3.25">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/JAS.1.17">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
