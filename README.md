@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ THURSDAY · DECEMBER 10, 2026 ✧</sub></p>
+<p><sub>✧ FRIDAY · DECEMBER 11, 2026 ✧</sub></p>
 
-<p><i>“Every good and perfect gift is from above, coming down from the Father of the heavenly lights, with whom there is no change or shifting shadow.”</i></p>
+<p><i>“For it is God who works in you to will and to act on behalf of His good purpose.”</i></p>
 
-<p><b>— James 1:17 (BSB)</b></p>
+<p><b>— Philippians 2:13 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/JAS.1.17">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/PHP.2.13">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
