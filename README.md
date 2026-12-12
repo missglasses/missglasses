@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ FRIDAY · DECEMBER 11, 2026 ✧</sub></p>
+<p><sub>✧ SATURDAY · DECEMBER 12, 2026 ✧</sub></p>
 
-<p><i>“For it is God who works in you to will and to act on behalf of His good purpose.”</i></p>
+<p><i>“Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened to you.”</i></p>
 
-<p><b>— Philippians 2:13 (BSB)</b></p>
+<p><b>— Matthew 7:7 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/PHP.2.13">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/MAT.7.7">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
