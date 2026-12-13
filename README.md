@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ SATURDAY · DECEMBER 12, 2026 ✧</sub></p>
+<p><sub>✧ SUNDAY · DECEMBER 13, 2026 ✧</sub></p>
 
-<p><i>“Ask, and it will be given to you; seek, and you will find; knock, and the door will be opened to you.”</i></p>
+<p><i>“The people walking in darkness have seen a great light; on those living in the land of the shadow of death, a light has dawned.”</i></p>
 
-<p><b>— Matthew 7:7 (BSB)</b></p>
+<p><b>— Isaiah 9:2 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/MAT.7.7">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/ISA.9.2">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
