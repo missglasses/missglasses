@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ SUNDAY · DECEMBER 13, 2026 ✧</sub></p>
+<p><sub>✧ MONDAY · DECEMBER 14, 2026 ✧</sub></p>
 
-<p><i>“The people walking in darkness have seen a great light; on those living in the land of the shadow of death, a light has dawned.”</i></p>
+<p><i>“And this is the confidence that we have before Him: If we ask anything according to His will, He hears us.”</i></p>
 
-<p><b>— Isaiah 9:2 (BSB)</b></p>
+<p><b>— 1 John 5:14 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/ISA.9.2">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/1JN.5.14">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
