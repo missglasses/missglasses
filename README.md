@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ WEDNESDAY · DECEMBER 16, 2026 ✧</sub></p>
+<p><sub>✧ THURSDAY · DECEMBER 17, 2026 ✧</sub></p>
 
-<p><i>“Devote yourselves to prayer, being watchful and thankful,”</i></p>
+<p><i>“Rejoice in the Lord always. I will say it again: Rejoice!”</i></p>
 
-<p><b>— Colossians 4:2 (BSB)</b></p>
+<p><b>— Philippians 4:4 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/COL.4.2">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/PHP.4.4">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
