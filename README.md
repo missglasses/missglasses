@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ THURSDAY · DECEMBER 17, 2026 ✧</sub></p>
+<p><sub>✧ FRIDAY · DECEMBER 18, 2026 ✧</sub></p>
 
-<p><i>“Rejoice in the Lord always. I will say it again: Rejoice!”</i></p>
+<p><i>“Now faith is the assurance of what we hope for and the certainty of what we do not see.”</i></p>
 
-<p><b>— Philippians 4:4 (BSB)</b></p>
+<p><b>— Hebrews 11:1 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/PHP.4.4">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/HEB.11.1">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
