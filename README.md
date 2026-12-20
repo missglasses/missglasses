@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ SATURDAY · DECEMBER 19, 2026 ✧</sub></p>
+<p><sub>✧ SUNDAY · DECEMBER 20, 2026 ✧</sub></p>
 
-<p><i>“Therefore the Lord Himself will give you a sign: Behold, the virgin will be with child and give birth to a son, and will call Him Immanuel.”</i></p>
+<p><i>“The angel replied, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One to be born will be called the Son of God.”</i></p>
 
-<p><b>— Isaiah 7:14 (BSB)</b></p>
+<p><b>— Luke 1:35 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/ISA.7.14">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/LUK.1.35">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
