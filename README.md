@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ SUNDAY · DECEMBER 20, 2026 ✧</sub></p>
+<p><sub>✧ MONDAY · DECEMBER 21, 2026 ✧</sub></p>
 
-<p><i>“The angel replied, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you. So the Holy One to be born will be called the Son of God.”</i></p>
+<p><i>“For the Mighty One has done great things for me. Holy is His name.”</i></p>
 
-<p><b>— Luke 1:35 (BSB)</b></p>
+<p><b>— Luke 1:49 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/LUK.1.35">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/LUK.1.49">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
