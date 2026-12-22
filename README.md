@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ MONDAY · DECEMBER 21, 2026 ✧</sub></p>
+<p><sub>✧ TUESDAY · DECEMBER 22, 2026 ✧</sub></p>
 
-<p><i>“For the Mighty One has done great things for me. Holy is His name.”</i></p>
+<p><i>“And she gave birth to her firstborn, a Son. She wrapped Him in swaddling cloths and laid Him in a manger, because there was no room for them in the inn.”</i></p>
 
-<p><b>— Luke 1:49 (BSB)</b></p>
+<p><b>— Luke 2:7 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/LUK.1.49">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/LUK.2.7">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
