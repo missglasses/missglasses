@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ WEDNESDAY · DECEMBER 23, 2026 ✧</sub></p>
+<p><sub>✧ THURSDAY · DECEMBER 24, 2026 ✧</sub></p>
 
-<p><i>“Just then an angel of the Lord stood before them, and the glory of the Lord shone around them, and they were terrified. But the angel said to them, “Do not be afraid! For behold, I bring you good news of great joy that will be for all the people:”</i></p>
+<p><i>“Today in the city of David a Savior has been born to you. He is Christ the Lord!”</i></p>
 
-<p><b>— Luke 2:9-10 (BSB)</b></p>
+<p><b>— Luke 2:11 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/LUK.2.9-10">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/LUK.2.11">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
