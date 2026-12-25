@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ THURSDAY · DECEMBER 24, 2026 ✧</sub></p>
+<p><sub>✧ FRIDAY · DECEMBER 25, 2026 ✧</sub></p>
 
-<p><i>“Today in the city of David a Savior has been born to you. He is Christ the Lord!”</i></p>
+<p><i>“She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.””</i></p>
 
-<p><b>— Luke 2:11 (BSB)</b></p>
+<p><b>— Matthew 1:21 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/LUK.2.11">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/MAT.1.21">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
