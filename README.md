@@ -15,13 +15,13 @@
 <!-- DAILY-VERSE:START -->
 <h2>𓆩♡𓆪 𝓐 𝓦𝓸𝓻𝓭 𝓯𝓸𝓻 𝓣𝓸𝓭𝓪𝔂 𓆩♡𓆪</h2>
 
-<p><sub>✧ FRIDAY · DECEMBER 25, 2026 ✧</sub></p>
+<p><sub>✧ SATURDAY · DECEMBER 26, 2026 ✧</sub></p>
 
-<p><i>“She will give birth to a Son, and you are to give Him the name Jesus, because He will save His people from their sins.””</i></p>
+<p><i>“Whatever you do, work at it with your whole being, as for the Lord and not for men,”</i></p>
 
-<p><b>— Matthew 1:21 (BSB)</b></p>
+<p><b>— Colossians 3:23 (BSB)</b></p>
 
-<p><a href="https://www.bible.com/bible/3034/MAT.1.21">♡ Read today's passage on Bible.com ♡</a></p>
+<p><a href="https://www.bible.com/bible/3034/COL.3.23">♡ Read today's passage on Bible.com ♡</a></p>
 <!-- DAILY-VERSE:END -->
 
 </div>
